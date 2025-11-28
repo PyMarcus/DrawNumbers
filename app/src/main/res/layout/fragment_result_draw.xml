@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".ResultDrawFragment"
+    android:background="@color/background_primary"
+    >
+
+    <TextView
+        android:id="@+id/tvResultTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/result_of_the_draw"
+        android:textAlignment="center"
+        android:textAppearance="@style/TextAppearance.RobotoFlex.LabelMedium"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        />
+    <TextView
+        android:id="@+id/tvResultContent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        tools:text="@string/first_result"
+        android:textAppearance="@style/TextAppearance.RobotoMono.Overline"
+        app:layout_constraintStart_toStartOf="parent"
+        android:textAlignment="center"
+        android:layout_marginTop="8dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvResultTitle"
+        />
+
+    <androidx.constraintlayout.helper.widget.Flow
+        android:id="@+id/flowResultNumbersHelper"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:flow_horizontalGap="16dp"
+        app:flow_maxElementsWrap="4"
+        app:flow_wrapMode="chain"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvResultContent"
+        android:layout_marginTop="8dp"
+        />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

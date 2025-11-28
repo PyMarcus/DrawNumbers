@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main_content_nav_graph"
+    app:startDestination="@id/drawerSettingsFragment">
+
+    <fragment
+        android:id="@+id/drawerSettingsFragment"
+        android:name="com.example.numbersdrawer.DrawerSettingsFragment"
+        android:label="fragment_drawer_settings"
+        tools:layout="@layout/fragment_drawer_settings" >
+        <action
+            android:id="@+id/action_drawerSettingsFragment_to_resultDrawFragment"
+            app:destination="@id/resultDrawFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/resultDrawFragment"
+        android:name="com.example.numbersdrawer.ResultDrawFragment"
+        android:label="fragment_result_draw"
+        tools:layout="@layout/fragment_result_draw" />
+</navigation>

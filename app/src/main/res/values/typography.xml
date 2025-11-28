@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ========================================================= -->
+    <!--                         SORA                              -->
+    <!-- ========================================================= -->
+
+    <!-- Display Medium (40px → 40sp / 130%) -->
+    <style name="TextAppearance.Sora.DisplayMedium" parent="TextAppearance.Material3.DisplayMedium">
+        <item name="fontFamily">@font/sora</item>
+        <item name="android:textSize">40sp</item>
+        <item name="lineHeight">52sp</item> <!-- 40 * 1.3 -->
+        <item name="android:lineSpacingMultiplier">1.3</item>
+        <item name="android:textStyle">bold</item> <!-- ExtraBold nativo não existe no Android; usar fontWeight via XML se quiser -->
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+    <!-- Display Small (32px → 32sp / 130%) -->
+    <style name="TextAppearance.Sora.DisplaySmall" parent="TextAppearance.Material3.DisplaySmall">
+        <item name="fontFamily">@font/sora</item>
+        <item name="android:textSize">32sp</item>
+        <item name="lineHeight">41.6sp</item> <!-- 32 * 1.3 -->
+        <item name="android:lineSpacingMultiplier">1.3</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+
+    <!-- ========================================================= -->
+    <!--                    ROBOTO MONO (overline)                 -->
+    <!-- ========================================================= -->
+
+    <!-- Overline (16px → 16sp / 150%) -->
+    <style name="TextAppearance.RobotoMono.Overline" parent="TextAppearance.MaterialComponents.Overline">
+        <item name="fontFamily">@font/roboto_mono</item>
+        <item name="android:textSize">16sp</item>
+        <item name="lineHeight">24sp</item> <!-- 16 * 1.5 -->
+        <item name="android:lineSpacingMultiplier">1.5</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+
+    <!-- ========================================================= -->
+    <!--                      ROBOTO FLEX                          -->
+    <!-- ========================================================= -->
+
+    <!-- Paragraph Medium (14px → 14sp / 150%) -->
+    <style name="TextAppearance.RobotoFlex.ParagraphMedium" parent="TextAppearance.Material3.BodyMedium">
+        <item name="fontFamily">@font/roboto_flex</item>
+        <item name="android:textSize">14sp</item>
+        <item name="lineHeight">21sp</item> <!-- 14 * 1.5 -->
+        <item name="android:lineSpacingMultiplier">1.5</item>
+        <item name="android:textFontWeight">500</item> <!-- Medium -->
+    </style>
+
+    <!-- Paragraph Small (12px → 12sp / 150%) -->
+    <style name="TextAppearance.RobotoFlex.ParagraphSmall" parent="TextAppearance.Material3.BodySmall">
+        <item name="fontFamily">@font/roboto_flex</item>
+        <item name="android:textSize">12sp</item>
+        <item name="lineHeight">18sp</item> <!-- 12 * 1.5 -->
+        <item name="android:lineSpacingMultiplier">1.5</item>
+        <item name="android:textFontWeight">500</item>
+    </style>
+
+    <!-- Label Medium (20px → 20sp / 150%) -->
+    <style name="TextAppearance.RobotoFlex.LabelMedium" parent="TextAppearance.Material3.LabelMedium">
+        <item name="fontFamily">@font/roboto_flex</item>
+        <item name="android:textSize">20sp</item>
+        <item name="lineHeight">30sp</item> <!-- 20 * 1.5 -->
+        <item name="android:lineSpacingMultiplier">1.5</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Label Small (16px → 16sp / 150%) -->
+    <style name="TextAppearance.RobotoFlex.LabelSmall" parent="TextAppearance.Material3.LabelSmall">
+        <item name="fontFamily">@font/roboto_flex</item>
+        <item name="android:textSize">16sp</item>
+        <item name="lineHeight">24sp</item> <!-- 16 * 1.5 -->
+        <item name="android:lineSpacingMultiplier">1.5</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+</resources>

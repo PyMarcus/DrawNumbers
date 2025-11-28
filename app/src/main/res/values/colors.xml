@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ================= CONTENT ================= -->
+    <color name="content_primary">#FFFFFF</color>
+    <color name="content_secondary">#C7C9CC</color>
+    <color name="content_tertiary">#D9D9D9</color>
+    <color name="content_brand">#C58DE7</color>
+    <color name="color_inverse">#030203</color>
+
+    <!-- ================= BACKGROUND ================= -->
+    <color name="background_primary">#020202</color>
+    <color name="background_secondary">#111012</color>
+    <color name="background_tertiary">#24222E</color>
+    <color name="background_brand">#C58DE7</color>
+    <color name="background_gray">#3D3D3D</color>
+
+    <!-- ================= ACCENT ================= -->
+    <color name="accent_pink">#D586E0</color>
+    <color name="accent_blue">#91A1FA</color>
+    <color name="accent_green">#77C0A3</color>
+    <color name="accent_lime">#D1DC97</color>
+    <color name="accent_red">#E9A9B3</color>
+
+    <!-- COLORS PARA GRADIENTS (sólidas, apenas como tokens) -->
+    <color name="gradient_border_1">#77C0AF</color>
+    <color name="gradient_border_2">#D1DC97</color>
+    <color name="gradient_border_3">#E9A9B3</color>
+    <color name="gradient_border_4">#D586E0</color>
+    <color name="gradient_border_5">#91A1FA</color>
+
+    <color name="gradient_background_start">#D586E0</color>
+    <color name="gradient_background_end">#91A1FA</color>
+
+    <color name="gradient_content_start">#C7C9CC</color>
+    <color name="gradient_content_end">#3D3D3D</color>
+
+</resources>

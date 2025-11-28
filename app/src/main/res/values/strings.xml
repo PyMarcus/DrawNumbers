@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">NumbersDrawer</string>
+    <string name="main_bg">Main Image</string>
+    <string name="image_logo">logo</string>
+    <string name="online">ONLINE</string>
+    <string name="free">- FREE</string>
+    <string name="numbers_drawer">NUMBERS DRAWER</string>
+    <string name="drawer">Drawer</string>
+    <string name="drawer_again">Drawer Again</string>
+    <string name="how_to">How it works?</string>
+    <string name="sub_how_to">The number drawer chooses random numbers within a range defined by the user
+    and it shows the result on the screen</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="i_want_to_draw">I want to draw</string>
+    <string name="define_the_range_and_the_numbers_and_then_click_in_draw_to_see_the_results">Define the range and the numbers, and then click in \'Draw\' to see the results</string>
+    <string name="numbers">NUMBERS</string>
+    <string name="of">OF</string>
+    <string name="until">UNTIL</string>
+    <string name="don_t_repeat_the_number">Don\'t repeat the number</string>
+    <string name="result_of_the_draw">RESULT OF THE DRAW</string>
+    <string name="first_result">%1sº RESULT</string>
+
+</resources>
